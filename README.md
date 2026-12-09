@@ -108,7 +108,7 @@ The site uses the BlackFacts design system (`@blackfacts/ui`) and BlackFacts too
 - `@blackfacts/ui` is installed from **GitHub Packages** (`npm.pkg.github.com`). The repository's `.npmrc` points the `@blackfacts` scope there and reads the token from the `NODE_AUTH_TOKEN` environment variable, so no secret is ever committed.
 - On your machine, you set `NODE_AUTH_TOKEN` yourself. In GitHub Actions, it comes from a repository secret.
 - Only built packages are installed. The private source code is never copied into this repository.
-- People without access to the private packages can still read every prompt and decision. Whether they can also build the site without access is an open question in the requirements.
+- People without access to the private packages can still read and follow every prompt and decision, but need package access to build the exact site ([decision 0002](docs/decisions/0002-private-packages-read-only-reproducible.md)).
 
 The options considered (GitHub Packages, git submodules, vendoring, a public npm release), their tradeoffs and the recommendation are in [docs/PRIVATE-PACKAGES.md](docs/PRIVATE-PACKAGES.md).
 

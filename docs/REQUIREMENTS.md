@@ -113,7 +113,7 @@ This matters because a site with no server-side features can become a fully stat
 
 These are asked one at a time; answers move into [decisions/](decisions/).
 
-1. **Can outsiders build it?** Should people without access to the private BlackFacts packages be able to build the site? (Options: require access; make `@blackfacts/ui` publicly installable; or keep a fallback build that uses only public packages.)
+1. ~~**Can outsiders build it?**~~ Decided: reproducible by reading for now; building needs package access. See [decision 0002](decisions/0002-private-packages-read-only-reproducible.md).
 2. **Deploy action.** Copy the BlackFacts shared-hosting deploy action into this public repo, or write an equivalent small deploy script here?
 3. **Content permission.** Has BAMIT agreed to its content and images being copied into a public repository, and who approves the site before the domain switch?
 4. **Hosting target.** Which Bluehost account and folder (or temporary domain) should the site deploy to first?

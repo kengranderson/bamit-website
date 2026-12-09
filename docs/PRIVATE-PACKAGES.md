@@ -1,6 +1,6 @@
 # Using private BlackFacts packages from a public repository
 
-**Status:** Draft 1 (2026-12-09). Recommendation below; final choice pending (open question 1 in [REQUIREMENTS.md](REQUIREMENTS.md)).
+**Status:** Decided 2026-12-09: option A, reproducible by reading for now ([decision 0002](decisions/0002-private-packages-read-only-reproducible.md)).
 
 ## The situation
 
@@ -80,7 +80,7 @@ Keep a thin adapter layer in this repo so that, without a token, the site builds
 Then decide (open question 1) how outsiders reproduce the work:
 
 - If reproducibility by anyone is essential to the showcase, the strongest answer is **D** (publish the design system) and the cheapest is **E** (a fallback theme).
-- If it is enough that outsiders can **read and follow** every prompt and decision, while only BlackFacts collaborators can build the exact site, **A alone** is fine. This is the default until decided.
+- If it is enough that outsiders can **read and follow** every prompt and decision, while only BlackFacts collaborators can build the exact site, **A alone** is fine. **This is what was chosen for now.**
 
 ## BlackFacts tools (scripts and actions)
 

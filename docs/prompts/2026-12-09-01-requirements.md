@@ -28,4 +28,5 @@ None yet.
 
 ## Decisions
 
-Pending: the open questions at the end of [REQUIREMENTS.md](../REQUIREMENTS.md).
+- [0002](../decisions/0002-private-packages-read-only-reproducible.md): reproducible by reading for now (chosen from a decision card).
+- Remaining: the open questions at the end of [REQUIREMENTS.md](../REQUIREMENTS.md).

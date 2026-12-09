@@ -5,3 +5,4 @@ One short file per decision, named `NNNN-title.md`, with: the question, the opti
 | # | Decision | Status |
 |---|---|---|
 | [0001](0001-react-vite-static-output.md) | React + Vite, static output served anywhere | Accepted |
+| [0002](0002-private-packages-read-only-reproducible.md) | Private packages from GitHub Packages; reproducible by reading for now | Accepted |
