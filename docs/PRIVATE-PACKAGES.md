@@ -38,7 +38,7 @@ Tradeoffs:
 | For | Against |
 |---|---|
 | Already how `@blackfacts/ui` is published, so nothing new to set up on that side | Anyone without access to the package cannot run `npm ci` |
-| Versioned: the site pins a version and upgrades on purpose | Workflows triggered from forks get no secrets, so outside pull requests cannot build in CI |
+| Versioned: the site pins a version and upgrades on purpose | Workflows triggered from forks get no secrets, so pull requests from forks cannot build in CI |
 | No private source code in this repo, only the built package in `node_modules` (which is never committed) | A classic token reaches every package the account can read, so it should belong to a low-privilege account |
 | Standard npm workflow that any AI assistant knows | |
 
@@ -63,7 +63,7 @@ Commit the built `dist/` of `@blackfacts/ui` into this repo.
 
 ### D. Publish `@blackfacts/ui` publicly on npmjs.com
 
-- Anyone can install it with no token, so the site is fully reproducible and outside contributors can build in CI.
+- Anyone can install it with no token, so the site is fully reproducible and pull requests from forks can build in CI.
 - But it makes the design system public, which is a business decision for BlackFacts, not a technical one.
 
 ### E. A fallback build without the private packages
@@ -79,7 +79,7 @@ Keep a thin adapter layer in this repo so that, without a token, the site builds
 
 Then decide (open question 1) how outsiders reproduce the work:
 
-- If reproducibility by anyone is essential to the showcase, the strongest answer is **D** (publish the design system) and the cheapest is **E** (a fallback theme).
+- If reproducibility by anyone is essential to the demonstration, the strongest answer is **D** (publish the design system) and the cheapest is **E** (a fallback theme).
 - If it is enough that outsiders can **read and follow** every prompt and decision, while only BlackFacts collaborators can build the exact site, **A alone** is fine. **This is what was chosen for now.**
 
 ## BlackFacts tools (scripts and actions)

@@ -7,7 +7,7 @@ Website for the Black Alumni of MIT (BAMIT), rebuilt in the open.
 This repository has two jobs at the same time:
 
 1. **Be the BAMIT website.** A modern rebuild of [public.bamit.org](https://public.bamit.org/) that is fast, easy to change and cheap to host.
-2. **Be a public demonstration of how it was built.** The site is built using nothing but prompts to an AI coding assistant plus minor configuration, and every step is written down so that anyone can reproduce it.
+2. **Be a public demonstration of how it was built.** The site is built using nothing but prompts to an AI coding assistant plus minor configuration, and every step is written down.
 
 ## Goals
 
@@ -23,13 +23,13 @@ The new site should be:
 - **Portable.** The build output is plain, minified HTML, JavaScript and CSS that any web server can serve. It is published to Bluehost first, but nothing ties it to Bluehost.
 - **Faithful.** It keeps the current site's content, structure and links, so nothing that people have bookmarked or shared breaks.
 
-### Big picture: a reproducible, prompt-built project
+### Big picture: a public, prompt-built demonstration
 
 This project is also a public showcase of what a small team can do with modern AI-assisted engineering: demonstrating real technical leadership by doing the work in the open.
 
 - **Built with prompts.** The code is written by an AI coding assistant from plain-language prompts. People supply goals, decisions, review and a small amount of configuration (accounts, secrets, DNS).
 - **Documented as it happens.** Each working session's prompts, decisions and results are logged in [docs/prompts/](docs/prompts/) and [docs/decisions/](docs/decisions/), so the history explains not only what was built but how.
-- **Reproducible.** Someone else should be able to follow this README and the prompt log to build an equivalent site for their own organization.
+- **Reproducible on paper.** The README and the prompt log record every step it took to build the site.
 - **Reusable assets.** The site is built from the BlackFacts design system and tools, showing how shared private building blocks speed up new projects. See [Using the private BlackFacts packages](#using-the-private-blackfacts-packages) for how that works in a public repository.
 
 Both goals are worked on in parallel: every change to the site comes with the documentation of how it was made.
@@ -50,7 +50,7 @@ The details and the reasons for each choice are in [docs/REQUIREMENTS.md](docs/R
 
 ## Prerequisites
 
-To **read along or reproduce the approach**, you need only a GitHub account and an AI coding assistant.
+To **read along**, you need nothing but a web browser.
 
 To **build this site locally** you need:
 
@@ -130,11 +130,9 @@ docs/
 
 Folders for the site itself (`src/`, `content/`, `public/`) arrive with the first build.
 
-## How to contribute or reproduce
+## About this project
 
-1. Read [docs/prompts/](docs/prompts/) from the first session onward to see how each part was requested.
-2. Read [docs/decisions/](docs/decisions/) for why things are the way they are.
-3. To propose a change, open an issue or pull request. If an AI assistant wrote the change, include the prompt you used in the pull request description so the log stays complete.
+This is a demonstration of how a website can be built in 2026 using AI-assisted engineering: everything needed to follow along is in this repository. It is not a course, and it does not offer training or support. Where it goes next will depend on who gets involved.
 
 ## License
 
