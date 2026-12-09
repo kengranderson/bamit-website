@@ -1,0 +1,114 @@
+/*
+ * Layout: Classic spacing.
+ * Measurements copied from public.bamit.org (Squarespace) on 2026-12-09 at a
+ * 1440px-wide window: fixed 80px header over the hero, 956px content area with
+ * a 626px text column on its left, 18/24 body text, 48/54 statements.
+ *
+ * A layout file sets ONLY sizes, spacing and grid shape. No colors, no fonts.
+ */
+:root {
+  /* Header */
+  --header-position: fixed;
+  --header-h: 80px;
+  --header-offset: var(--header-h);
+  --size-header-max: none;
+  --space-header-x: 20px;
+  --size-logo: 48px;
+  --space-nav: 6px 28px;
+  --fs-nav: 18px;
+  --nav-list-display: block;
+  --nav-menu-button: none;
+
+  /* Spacing scale */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 48px;
+  --space-gutter: 20px;
+  --space-section: 96px;
+  --space-section-tight: 24px;
+  --space-block: 18px;
+  --space-label-gap: 48px;
+  --space-indent: 40px;
+  --space-list: 9px;
+  --list-marker: none;
+  --space-grid: 33px;
+  --space-people-row: 32px;
+  --space-footer: 96px;
+  --space-footer-link: 18px;
+
+  /* Widths */
+  --size-content: 956px;
+  --size-text: 626px;
+  --text-column-inset: 0;
+  --size-divider: 296px;
+  --size-quote: 760px;
+  --size-hero-h: 726px;
+  --size-band: 100px;
+  --ratio-feature: 956 / 359;
+
+  /* Type scale */
+  --fs-body: 18px;
+  --lh-body: 24px;
+  --fs-small: 18px;
+  --lh-small: 24px;
+  --fs-hero: 72px;
+  --lh-hero: 1.02;
+  --fs-label: 27px;
+  --lh-label: 24px;
+  --fs-statement: 48px;
+  --lh-statement: 54px;
+  --fs-card-title: 60px;
+  --lh-card-title: 66px;
+  --fs-quote: 36px;
+  --lh-quote: 48px;
+  --fs-footer: 18px;
+
+  /* Grids and cards */
+  --cols-org: 3;
+  --cols-people: 4;
+  --cols-footer: 2fr 1fr 2fr;
+  --size-photo-w: auto;
+  --ratio-photo: auto;
+  --footer-about-span: auto;
+  --size-photo-h: 224px;
+  --card-bg: transparent;
+  --card-border-width: 0;
+  --card-accent-width: 0;
+  --card-radius: 0;
+  --card-pad: 0;
+  --card-shadow: none;
+}
+
+/* Squarespace collapses the menu below about 1024px. */
+@media (max-width: 1024px) {
+  :root {
+    --nav-list-display: none;
+    --nav-menu-button: block;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-h: 64px;
+    --size-logo: 36px;
+    --space-section: 64px;
+    --space-label-gap: 28px;
+    --space-indent: 20px;
+    --size-hero-h: 520px;
+    --fs-hero: 44px;
+    --fs-label: 22px;
+    --fs-statement: 34px;
+    --lh-statement: 40px;
+    --fs-card-title: 44px;
+    --lh-card-title: 50px;
+    --fs-quote: 26px;
+    --lh-quote: 36px;
+    --cols-org: 1;
+    --cols-people: 2;
+    --cols-footer: 1fr;
+    --size-photo-h: 180px;
+    --space-footer: 64px;
+  }
+}

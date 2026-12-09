@@ -1,0 +1,65 @@
+/*
+ * Theme: BlackFacts
+ * The BlackFacts everyday look: red, yellow, green and black on cream, with
+ * Fraunces headings, Source Sans 3 body text and the red-black-green stripe on
+ * the header and footer. Same role structure as the BlackFacts design system.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Source+Sans+3:wght@400;600;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-label: 'Source Sans 3', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #fbf7ef;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f2ead9;
+  --color-border: #e2d7c1;
+  --color-text: #141414;
+  --color-text-muted: #4d4a44;
+  --color-heading: #141414;
+  --color-link: #1e6b3c;
+  --color-link-hover: #14512c;
+  --color-focus: #b3261e;
+
+  /* Action (buttons) */
+  --color-action: #b3261e;
+  --color-action-hover: #8c1d17;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #2a2a2a;
+  --color-chrome-solid: #2a2a2a;
+  --color-on-chrome: #fbf7ef;
+  --color-chrome-accent: #f5c518;
+
+  /* Hero */
+  --color-hero-overlay: rgba(20, 20, 20, 0.4);
+  --color-on-hero: #fbf7ef;
+
+  /* Footer and dark bands */
+  --color-inverse: #141414;
+  --color-on-inverse: #fbf7ef;
+  --color-on-inverse-muted: #cfc6b4;
+  --color-inverse-border: #3a3a3a;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 600;
+  --weight-hero: 700;
+  --weight-label: 700;
+  --weight-card-title: 600;
+  --tracking-label: 0.14em;
+  --tracking-nav: 0.08em;
+  --radius-button: 6px;
+  --radius-card: 12px;
+  --radius-image: 10px;
+  --radius-photo: 10px;
+  --chrome-stripe: linear-gradient(90deg, #b3261e 0 33.3%, #141414 33.3% 66.6%, #1e6b3c 66.6%);
+  --chrome-stripe-size: 5px;
+  --shadow-card: 0 2px 8px rgba(20, 20, 20, 0.08);
+}

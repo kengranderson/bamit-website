@@ -1,0 +1,86 @@
+/*
+ * Layout: Compact (tight mobile).
+ * Built phone-first: a 56px header that always uses the menu button, a tight
+ * vertical rhythm, a short hero, 16px body text, and two-up grids for people
+ * on phones (four-up on wide screens). Good for dense pages and small screens.
+ *
+ * A layout file sets ONLY sizes, spacing and grid shape. No colors, no fonts.
+ */
+:root {
+  --header-position: sticky;
+  --header-h: 56px;
+  --header-offset: 0px;
+  --size-header-max: 1080px;
+  --space-header-x: 12px;
+  --size-logo: 30px;
+  --space-nav: 4px 16px;
+  --fs-nav: 15px;
+  --nav-list-display: none;
+  --nav-menu-button: block;
+
+  --space-2xs: 2px;
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 28px;
+  --space-gutter: 16px;
+  --space-section: 40px;
+  --space-section-tight: 8px;
+  --space-block: 12px;
+  --space-label-gap: 10px;
+  --space-indent: 18px;
+  --space-list: 8px;
+  --list-marker: '•';
+  --space-grid: 14px;
+  --space-people-row: 18px;
+  --space-footer: 40px;
+  --space-footer-link: 6px;
+
+  --size-content: 1040px;
+  --size-text: 72ch;
+  --text-column-inset: 0;
+  --size-divider: 100%;
+  --size-quote: 60ch;
+  --size-hero-h: clamp(260px, 52vh, 420px);
+  --size-band: 0px;
+  --ratio-feature: 2 / 1;
+
+  --fs-body: 16px;
+  --lh-body: 1.5;
+  --fs-small: 14px;
+  --lh-small: 1.35;
+  --fs-hero: clamp(32px, 7vw, 56px);
+  --lh-hero: 1.05;
+  --fs-label: 13px;
+  --lh-label: 1.2;
+  --fs-statement: clamp(22px, 4.2vw, 32px);
+  --lh-statement: 1.18;
+  --fs-card-title: 24px;
+  --lh-card-title: 1.15;
+  --fs-quote: clamp(19px, 3vw, 24px);
+  --lh-quote: 1.4;
+  --fs-footer: 14px;
+
+  --cols-org: 3;
+  --cols-people: 4;
+  --cols-footer: 2fr 1fr 1fr;
+  --size-photo-w: 100%;
+  --ratio-photo: 1 / 1;
+  --footer-about-span: auto;
+  --size-photo-h: auto;
+  --card-bg: var(--color-surface);
+  --card-border-width: 1px;
+  --card-accent-width: 3px;
+  --card-radius: var(--radius-button);
+  --card-pad: 14px;
+  --card-shadow: none;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --cols-org: 1;
+    --cols-people: 2;
+    --cols-footer: 1fr 1fr;
+    --footer-about-span: 1 / -1;
+  }
+}

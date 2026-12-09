@@ -1,0 +1,60 @@
+/*
+ * Theme: Harbor
+ * Navy and sky blue. Merriweather headings, Open Sans body.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,700&family=Open+Sans:wght@400;600;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Merriweather', Georgia, serif;
+  --font-body: 'Open Sans', system-ui, sans-serif;
+  --font-label: 'Open Sans', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #f7f9fc;
+  --color-surface: #ffffff;
+  --color-surface-alt: #e6edf6;
+  --color-border: #d3dde9;
+  --color-text: #1f2a37;
+  --color-text-muted: #4f5d6e;
+  --color-heading: #13294b;
+  --color-link: #1b5fa8;
+  --color-link-hover: #13447a;
+  --color-focus: #1b5fa8;
+
+  /* Action (buttons) */
+  --color-action: #1b5fa8;
+  --color-action-hover: #13447a;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #13294b;
+  --color-chrome-solid: #13294b;
+  --color-on-chrome: #eef3fa;
+  --color-chrome-accent: #8fc1ec;
+
+  /* Hero */
+  --color-hero-overlay: rgba(10, 25, 50, 0.45);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #13294b;
+  --color-on-inverse: #eef3fa;
+  --color-on-inverse-muted: #aebfd6;
+  --color-inverse-border: #2a4168;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 400;
+  --weight-hero: 700;
+  --weight-label: 700;
+  --tracking-label: 0.12em;
+  --tracking-nav: 0.08em;
+  --radius-button: 4px;
+  --radius-card: 8px;
+  --radius-image: 8px;
+  --radius-photo: 8px;
+  --shadow-card: 0 2px 10px rgba(19, 41, 75, 0.08);
+}

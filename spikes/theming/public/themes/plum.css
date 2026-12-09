@@ -1,0 +1,57 @@
+/*
+ * Theme: Plum
+ * Purple and gold. Playfair Display headings, Lato body.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Lato:wght@400;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Lato', system-ui, sans-serif;
+  --font-label: 'Lato', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #fbf8fc;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f0e8f4;
+  --color-border: #e0d2e8;
+  --color-text: #2a2030;
+  --color-text-muted: #5e5066;
+  --color-heading: #3d1f4d;
+  --color-link: #6b2c91;
+  --color-link-hover: #4d1f69;
+  --color-focus: #6b2c91;
+
+  /* Action (buttons) */
+  --color-action: #6b2c91;
+  --color-action-hover: #4d1f69;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #3d1f4d;
+  --color-chrome-solid: #3d1f4d;
+  --color-on-chrome: #f7eefb;
+  --color-chrome-accent: #e0b84c;
+
+  /* Hero */
+  --color-hero-overlay: rgba(40, 15, 55, 0.45);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #2a1535;
+  --color-on-inverse: #f7eefb;
+  --color-on-inverse-muted: #c2b0cd;
+  --color-inverse-border: #46305a;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 400;
+  --weight-hero: 700;
+  --weight-label: 700;
+  --tracking-label: 0.16em;
+  --tracking-nav: 0.1em;
+  --radius-button: 2px;
+  --radius-card: 4px;
+}

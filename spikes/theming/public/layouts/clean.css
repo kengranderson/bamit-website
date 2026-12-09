@@ -1,0 +1,93 @@
+/*
+ * Layout: Clean.
+ * More white space, a fluid type scale (clamp), a solid sticky header,
+ * centered reading column, and real cards with padding and a top accent.
+ *
+ * A layout file sets ONLY sizes, spacing and grid shape. No colors, no fonts.
+ */
+:root {
+  --header-position: sticky;
+  --header-h: 72px;
+  --header-offset: 0px;
+  --size-header-max: 1240px;
+  --space-header-x: clamp(16px, 4vw, 32px);
+  --size-logo: 40px;
+  --space-nav: 4px 22px;
+  --fs-nav: 15px;
+  --nav-list-display: block;
+  --nav-menu-button: none;
+
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 28px;
+  --space-lg: 56px;
+  --space-gutter: clamp(20px, 5vw, 40px);
+  --space-section: clamp(72px, 10vw, 128px);
+  --space-section-tight: 16px;
+  --space-block: 1.1em;
+  --space-label-gap: 20px;
+  --space-indent: 32px;
+  --space-list: 14px;
+  --list-marker: '—';
+  --space-grid: clamp(20px, 3vw, 32px);
+  --space-people-row: 40px;
+  --space-footer: 80px;
+  --space-footer-link: 12px;
+
+  --size-content: 1120px;
+  --size-text: 68ch;
+  --text-column-inset: auto;
+  --size-divider: 120px;
+  --size-quote: 52ch;
+  --size-hero-h: min(78vh, 720px);
+  --size-band: 0px;
+  --ratio-feature: 16 / 7;
+
+  --fs-body: clamp(17px, 0.35vw + 15.5px, 19px);
+  --lh-body: 1.65;
+  --fs-small: 15px;
+  --lh-small: 1.45;
+  --fs-hero: clamp(44px, 6vw, 84px);
+  --lh-hero: 1.05;
+  --fs-label: 15px;
+  --lh-label: 1.2;
+  --fs-statement: clamp(32px, 3.6vw, 52px);
+  --lh-statement: 1.12;
+  --fs-card-title: clamp(30px, 2.6vw, 40px);
+  --lh-card-title: 1.1;
+  --fs-quote: clamp(24px, 2.6vw, 34px);
+  --lh-quote: 1.35;
+  --fs-footer: 16px;
+
+  --cols-org: 3;
+  --cols-people: 4;
+  --cols-footer: 2fr 1fr 1fr;
+  --size-photo-w: 100%;
+  --ratio-photo: 4 / 5;
+  --footer-about-span: auto;
+  --size-photo-h: auto;
+  --card-bg: var(--color-surface);
+  --card-border-width: 1px;
+  --card-accent-width: 4px;
+  --card-radius: var(--radius-card);
+  --card-pad: clamp(20px, 2.4vw, 32px);
+  --card-shadow: var(--shadow-card);
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --nav-list-display: none;
+    --nav-menu-button: block;
+    --cols-people: 3;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --cols-org: 1;
+    --cols-people: 2;
+    --cols-footer: 1fr;
+    --space-people-row: 28px;
+  }
+}

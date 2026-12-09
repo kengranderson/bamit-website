@@ -1,0 +1,61 @@
+/*
+ * Theme: Midnight
+ * A dark theme. Same pages, light text on near-black, sky-blue accents.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-label: 'Inter', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #0f1419;
+  --color-surface: #18202a;
+  --color-surface-alt: #141b23;
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-text: #d3dae2;
+  --color-text-muted: #9aa6b2;
+  --color-heading: #f2f5f8;
+  --color-link: #7cc4ff;
+  --color-link-hover: #b0dcff;
+  --color-focus: #ffd166;
+
+  /* Action (buttons) */
+  --color-action: #7cc4ff;
+  --color-action-hover: #b0dcff;
+  --color-on-action: #0b1016;
+
+  /* Header */
+  --color-chrome: rgba(15, 20, 25, 0.88);
+  --color-chrome-solid: #0f1419;
+  --color-on-chrome: #e8eef4;
+  --color-chrome-accent: #7cc4ff;
+
+  /* Hero */
+  --color-hero-overlay: rgba(5, 8, 12, 0.55);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #090c10;
+  --color-on-inverse: #e8eef4;
+  --color-on-inverse-muted: #8f9ba7;
+  --color-inverse-border: #1f2731;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 300;
+  --weight-hero: 700;
+  --weight-label: 600;
+  --weight-card-title: 600;
+  --tracking-statement: -0.01em;
+  --radius-button: 8px;
+  --radius-card: 12px;
+  --radius-image: 12px;
+  --radius-photo: 50%;
+  --chrome-blur: blur(10px);
+  --shadow-panel: 0 10px 30px rgba(0, 0, 0, 0.6);
+}

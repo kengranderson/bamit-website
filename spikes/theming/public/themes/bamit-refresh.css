@@ -1,0 +1,62 @@
+/*
+ * Theme: BAMIT Refresh
+ * Same identity as Classic (Garamond, condensed labels, BAMIT green and teal),
+ * with a solid deep-teal header and every text pair at WCAG AA or better.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,600&family=Barlow+Condensed:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-label: 'Barlow Condensed', 'Futura PT Condensed', 'Arial Narrow', sans-serif;
+  --font-logo: 'Barlow Condensed', 'Futura PT Condensed', 'Arial Narrow', sans-serif;
+
+  /* Page and text */
+  --color-page: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f1f5f3;
+  --color-border: #d9e2de;
+  --color-text: #33363a;
+  --color-text-muted: #5b6066;
+  --color-heading: #2a2d33;
+  --color-link: #25703a;
+  --color-link-hover: #18502a;
+  --color-focus: #25703a;
+
+  /* Action (buttons) */
+  --color-action: #25703a;
+  --color-action-hover: #18502a;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #245e4f;
+  --color-chrome-solid: #245e4f;
+  --color-on-chrome: #ffffff;
+  --color-chrome-accent: #9fd8c2;
+
+  /* Hero */
+  --color-hero-overlay: rgba(10, 30, 25, 0.35);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #1b2421;
+  --color-on-inverse: #f2f5f4;
+  --color-on-inverse-muted: #aab7b2;
+  --color-inverse-border: #34413d;
+
+  /* Type details and shape */
+  --weight-hero: 600;
+  --weight-label: 600;
+  --tracking-statement: 0.5px;
+  --tracking-label: 2.5px;
+  --tracking-nav: 1.5px;
+  --radius-button: 4px;
+  --radius-card: 6px;
+  --radius-image: 4px;
+  --radius-photo: 4px;
+  --shadow-card: 0 1px 3px rgba(20, 40, 35, 0.08);
+  --shadow-chrome: 0 1px 0 rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,58 @@
+/*
+ * Theme: High Contrast
+ * Maximum contrast for low vision: black on white, underlined links, thick
+ * focus ring color, and Atkinson Hyperlegible throughout.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-label: 'Atkinson Hyperlegible', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f0f0f0;
+  --color-border: #000000;
+  --color-text: #000000;
+  --color-text-muted: #222222;
+  --color-heading: #000000;
+  --color-link: #0b3fa8;
+  --color-link-hover: #000000;
+  --color-focus: #c4001d;
+
+  /* Action (buttons) */
+  --color-action: #000000;
+  --color-action-hover: #0b3fa8;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #000000;
+  --color-chrome-solid: #000000;
+  --color-on-chrome: #ffffff;
+  --color-chrome-accent: #ffd400;
+
+  /* Hero */
+  --color-hero-overlay: rgba(0, 0, 0, 0.65);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #000000;
+  --color-on-inverse: #ffffff;
+  --color-on-inverse-muted: #e6e6e6;
+  --color-inverse-border: #ffffff;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 700;
+  --weight-hero: 700;
+  --weight-label: 700;
+  --weight-person-name: 700;
+  --tracking-label: 0.06em;
+  --tracking-nav: 0.04em;
+  --link-decoration: underline;
+}
