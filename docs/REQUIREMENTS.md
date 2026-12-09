@@ -1,6 +1,6 @@
 # Requirements
 
-**Status:** Draft 1 (2026-12-09). Open questions are at the end and are being decided one at a time. Each answer is recorded in [decisions/](decisions/) and reflected here.
+**Status:** Draft 2 (2026-12-09). All open questions are decided; each answer is recorded in [decisions/](decisions/) and reflected here. Next: phase 2 (scaffold).
 
 ## 1. Goals
 
@@ -110,9 +110,9 @@ This matters because a site with no server-side features can become a fully stat
 6. **Later:** review with BAMIT, fixes, then switch the bamit.org domain ([decision 0006](decisions/0006-domain-switch-later.md)).
 7. **Write-up:** the "how to reproduce this" guide, drawn from the prompt log.
 
-## 9. Open questions
+## 9. Open questions (all decided)
 
-These are asked one at a time; answers move into [decisions/](decisions/).
+Asked one at a time; the answers are in [decisions/](decisions/).
 
 1. ~~**Can outsiders build it?**~~ Decided: reproducible by reading for now; building needs package access. See [decision 0002](decisions/0002-private-packages-read-only-reproducible.md).
 2. ~~**Deploy action.**~~ Decided: write a small public deploy script here. See [decision 0003](decisions/0003-public-deploy-script.md).
@@ -121,4 +121,4 @@ These are asked one at a time; answers move into [decisions/](decisions/).
 5. ~~**Domain.**~~ Decided: demonstrate first on the temporary address; replacing bamit.org is longer term ([decision 0006](decisions/0006-domain-switch-later.md)).
 6. ~~**Drafts and one-off pages.**~~ Decided: announcements become News posts at their URLs; drafts are dropped ([decision 0007](decisions/0007-announcements-as-news.md)).
 7. ~~**Brand.**~~ Decided: pixel-perfect baseline plus a modernized look one drop-down away ([decision 0008](decisions/0008-pixel-perfect-baseline-with-theme-switcher.md)).
-8. **Repository home.** Keep the repo under the personal account, or move it to an organization?
+8. ~~**Repository home.**~~ Decided: stays under the personal account ([decision 0009](decisions/0009-repo-stays-personal.md)).

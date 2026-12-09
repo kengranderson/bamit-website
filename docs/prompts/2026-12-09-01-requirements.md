@@ -35,4 +35,6 @@ None yet.
 - [0006](../decisions/0006-domain-switch-later.md): demonstrate first; replacing bamit.org is longer term (answered in chat).
 - [0007](../decisions/0007-announcements-as-news.md): announcements become News posts; drafts dropped (chosen from a decision card).
 - [0008](../decisions/0008-pixel-perfect-baseline-with-theme-switcher.md): pixel-perfect baseline with a modernized look one drop-down away (answered in chat).
-- Remaining: the open questions at the end of [REQUIREMENTS.md](../REQUIREMENTS.md).
+- [0009](../decisions/0009-repo-stays-personal.md): repository stays under the personal account (chosen from a decision card).
+
+All open questions in [REQUIREMENTS.md](../REQUIREMENTS.md) are now decided.

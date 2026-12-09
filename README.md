@@ -2,7 +2,7 @@
 
 Website for the Black Alumni of MIT (BAMIT), rebuilt in the open.
 
-> **Status:** Requirements phase. No site code yet. Read [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) for what will be built and the open questions still being decided.
+> **Status:** Requirements done, scaffold next. No site code yet. Read [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) for what will be built and [docs/decisions/](docs/decisions/) for why.
 
 This repository has two jobs at the same time:
 
