@@ -8,3 +8,4 @@ One short file per decision, named `NNNN-title.md`, with: the question, the opti
 | [0002](0002-private-packages-read-only-reproducible.md) | Private packages from GitHub Packages; reproducible by reading for now | Accepted |
 | [0003](0003-public-deploy-script.md) | Deploy with a small public script written in this repo | Accepted |
 | [0004](0004-bamit-content-approved.md) | BAMIT content may be copied into this public repository | Accepted |
+| [0005](0005-first-deploy-target.md) | First deploy target is a Bluehost temporary-domain folder | Accepted |

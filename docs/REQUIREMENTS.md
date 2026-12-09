@@ -116,7 +116,7 @@ These are asked one at a time; answers move into [decisions/](decisions/).
 1. ~~**Can outsiders build it?**~~ Decided: reproducible by reading for now; building needs package access. See [decision 0002](decisions/0002-private-packages-read-only-reproducible.md).
 2. ~~**Deploy action.**~~ Decided: write a small public deploy script here. See [decision 0003](decisions/0003-public-deploy-script.md).
 3. ~~**Content permission.**~~ Decided: approved ([decision 0004](decisions/0004-bamit-content-approved.md)). Still open: who signs off on the site before the domain switch?
-4. **Hosting target.** Which Bluehost account and folder (or temporary domain) should the site deploy to first?
+4. ~~**Hosting target.**~~ Decided: a temporary-domain folder on the owner's Bluehost account ([decision 0005](decisions/0005-first-deploy-target.md)).
 5. **Domain.** Is the goal to replace public.bamit.org (and www.bamit.org), and who controls the bamit.org DNS today?
 6. **Drafts and one-off pages.** Keep, archive or drop the draft and one-off announcement pages?
 7. **Brand.** Keep BAMIT's current look (colors, fonts) inside the BlackFacts components, or refresh it?
