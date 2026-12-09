@@ -1,0 +1,62 @@
+/*
+ * Theme: Sunrise
+ * Warm orange on a soft peach page, with a light header. DM Serif Display and DM Sans.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-label: 'DM Sans', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #fffaf5;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fde9d8;
+  --color-border: #f1d3bc;
+  --color-text: #2f2622;
+  --color-text-muted: #6a564b;
+  --color-heading: #3b1f14;
+  --color-link: #b03f12;
+  --color-link-hover: #7f2d0c;
+  --color-focus: #b03f12;
+
+  /* Action (buttons) */
+  --color-action: #c2410c;
+  --color-action-hover: #9a330a;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #fff3e8;
+  --color-chrome-solid: #fff3e8;
+  --color-on-chrome: #3b1f14;
+  --color-chrome-accent: #c2410c;
+
+  /* Hero */
+  --color-hero-overlay: rgba(60, 25, 10, 0.35);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #3b1f14;
+  --color-on-inverse: #fde9d8;
+  --color-on-inverse-muted: #dcbba7;
+  --color-inverse-border: #5a3426;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 400;
+  --weight-hero: 400;
+  --weight-label: 700;
+  --weight-card-title: 400;
+  --tracking-label: 0.12em;
+  --tracking-nav: 0.06em;
+  --radius-button: 10px;
+  --radius-card: 16px;
+  --radius-image: 16px;
+  --radius-photo: 16px;
+  --shadow-chrome: 0 1px 0 rgba(59, 31, 20, 0.12);
+  --shadow-card: 0 6px 18px rgba(194, 65, 12, 0.08);
+}

@@ -1,0 +1,73 @@
+/*
+ * Theme: BAMIT Classic
+ * Baseline: the current public.bamit.org look, copied as closely as possible.
+ * Colors are the computed values from the live site (2026-12-09).
+ * Fonts: the live site uses Adobe Fonts (adobe-garamond-pro, futura-pt-condensed),
+ * licensed to the Squarespace site. Free Google stand-ins are used here
+ * (EB Garamond, Barlow Condensed). Using the exact fonts needs an Adobe Fonts
+ * web project for the new site, which is an open question.
+ *
+ * contrast-exception: on-chrome/chrome  The live header is a 40% teal wash with
+ *   white text. Over a light page it reads at about 1.6:1. Kept so the baseline
+ *   matches; the Refresh theme fixes it.
+ * contrast-exception: on-inverse-muted/inverse  The live footer text is 40% white
+ *   on #212121, about 3.7:1. Kept so the baseline matches; Refresh fixes it.
+ * contrast-exception: link/surface-alt  The live green link on the light gray
+ *   band is about 4.2:1. The band holds no links on the home page today.
+ *
+ * --color-chrome-solid is not on the live site: it backs the open phone menu.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,600&family=Barlow+Condensed:wght@300;500&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;
+  --font-body: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;
+  --font-label: 'Barlow Condensed', 'Futura PT Condensed', 'Arial Narrow', sans-serif;
+  --font-ui: system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #efefef;
+  --color-border: rgba(26, 26, 26, 0.15);
+  --color-text: rgba(26, 26, 26, 0.7);
+  --color-text-muted: rgba(26, 26, 26, 0.7);
+  --color-heading: #44444a;
+  --color-link: #2e8240;
+  --color-link-hover: #1f5c2c;
+  --color-focus: #2e8240;
+
+  /* Action (buttons) */
+  --color-action: #2e8240;
+  --color-action-hover: #1f5c2c;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: rgba(62, 149, 124, 0.4);
+  --color-chrome-solid: #2c6b59;
+  --color-on-chrome: rgba(255, 255, 255, 0.9);
+  --color-chrome-accent: #1f5f4b;
+
+  /* Hero */
+  --color-hero-overlay: rgba(0, 0, 0, 0.2);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #212121;
+  --color-on-inverse: rgba(255, 255, 255, 0.9);
+  --color-on-inverse-muted: rgba(255, 255, 255, 0.4);
+  --color-inverse-border: rgba(255, 255, 255, 0.15);
+
+  /* Type details and shape */
+  --weight-hero: 600;
+  --weight-heading: 400;
+  --weight-label: 500;
+  --weight-card-title: 700;
+  --tracking-hero: 1px;
+  --tracking-statement: 2px;
+  --tracking-label: 3px;
+  --tracking-nav: 2px;
+}

@@ -1,0 +1,60 @@
+/*
+ * Theme: Sandstone
+ * Terracotta and sand. Cormorant Garamond headings, Work Sans body.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Work+Sans:wght@400;500;600&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Cormorant Garamond', Garamond, serif;
+  --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-label: 'Work Sans', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #faf6f1;
+  --color-surface: #fffdfa;
+  --color-surface-alt: #efe3d4;
+  --color-border: #e0cfbb;
+  --color-text: #3a2e26;
+  --color-text-muted: #6b5a4d;
+  --color-heading: #5a2e1a;
+  --color-link: #9a3d1f;
+  --color-link-hover: #702c16;
+  --color-focus: #9a3d1f;
+
+  /* Action (buttons) */
+  --color-action: #9a3d1f;
+  --color-action-hover: #702c16;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #e9dccb;
+  --color-chrome-solid: #e9dccb;
+  --color-on-chrome: #3a2e26;
+  --color-chrome-accent: #9a3d1f;
+
+  /* Hero */
+  --color-hero-overlay: rgba(60, 30, 15, 0.35);
+  --color-on-hero: #fffdfa;
+
+  /* Footer and dark bands */
+  --color-inverse: #4a2a1a;
+  --color-on-inverse: #f6ebdf;
+  --color-on-inverse-muted: #d3bba6;
+  --color-inverse-border: #65402c;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 600;
+  --weight-hero: 600;
+  --weight-label: 600;
+  --weight-card-title: 600;
+  --tracking-label: 0.14em;
+  --tracking-nav: 0.08em;
+  --radius-button: 4px;
+  --radius-card: 8px;
+  --radius-image: 2px;
+  --radius-photo: 50% 50% 8px 8px;
+}

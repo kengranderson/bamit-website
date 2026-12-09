@@ -126,6 +126,8 @@ docs/
   DEPLOYMENT.md            publishing to Bluehost
   decisions/               one short record per decision (why, alternatives)
   prompts/                 the prompt log: what was asked in each session and what came of it
+spikes/
+  theming/                 proof of concept: re-skin the site by swapping one CSS file (12 themes, 3 layouts)
 ```
 
 Folders for the site itself (`src/`, `content/`, `public/`) arrive with the first build.

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BAMIT theming spike</title>
+    <!--
+      The whole look comes from two swappable stylesheets:
+        themes/<id>.css   colors, fonts and shape (the "skin")
+        layouts/<id>.css  spacing, type scale and grid (the "density")
+      The script below picks them from ?theme= / ?layout= or the last choice,
+      before the page paints, so there is no flash of the wrong skin.
+    -->
+    <link id="theme-css" rel="stylesheet" href="themes/bamit-classic.css" />
+    <link id="layout-css" rel="stylesheet" href="layouts/classic.css" />
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search);
+        var ok = /^[a-z0-9-]+$/;
+        function pick(kind) {
+          var v = q.get(kind) || localStorage.getItem('bamit-' + kind);
+          if (v && ok.test(v)) {
+            document.getElementById(kind + '-css').setAttribute('href', kind + 's/' + v + '.css');
+          }
+        }
+        try { pick('theme'); pick('layout'); } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

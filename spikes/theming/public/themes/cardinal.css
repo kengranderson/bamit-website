@@ -1,0 +1,56 @@
+/*
+ * Theme: Cardinal & Gray
+ * Deep cardinal red with warm grays. Source Serif headings, Inter body.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,600&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Source Serif 4', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-label: 'Inter', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f3f1f0;
+  --color-border: #e0dcda;
+  --color-text: #262626;
+  --color-text-muted: #5c5753;
+  --color-heading: #1d1d1d;
+  --color-link: #a31f34;
+  --color-link-hover: #7a1727;
+  --color-focus: #a31f34;
+
+  /* Action (buttons) */
+  --color-action: #a31f34;
+  --color-action-hover: #7a1727;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #a31f34;
+  --color-chrome-solid: #a31f34;
+  --color-on-chrome: #ffffff;
+  --color-chrome-accent: #f2c7ce;
+
+  /* Hero */
+  --color-hero-overlay: rgba(40, 8, 14, 0.4);
+  --color-on-hero: #ffffff;
+
+  /* Footer and dark bands */
+  --color-inverse: #2b2827;
+  --color-on-inverse: #f3f1f0;
+  --color-on-inverse-muted: #bdb6b2;
+  --color-inverse-border: #45403e;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 600;
+  --weight-label: 600;
+  --tracking-label: 0.1em;
+  --tracking-nav: 0.06em;
+  --radius-button: 3px;
+  --radius-card: 4px;
+}

@@ -1,0 +1,58 @@
+/*
+ * Theme: Forest
+ * Deep green and gold on cream. Lora headings, Nunito Sans body.
+ *
+ * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Lora', Georgia, serif;
+  --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --font-label: 'Nunito Sans', system-ui, sans-serif;
+
+  /* Page and text */
+  --color-page: #f7f4ea;
+  --color-surface: #fffdf7;
+  --color-surface-alt: #ebe5d3;
+  --color-border: #d9d1ba;
+  --color-text: #24291f;
+  --color-text-muted: #545a4b;
+  --color-heading: #1f3d2b;
+  --color-link: #2c6a3c;
+  --color-link-hover: #1f4c2b;
+  --color-focus: #2c6a3c;
+
+  /* Action (buttons) */
+  --color-action: #2c6a3c;
+  --color-action-hover: #1f4c2b;
+  --color-on-action: #ffffff;
+
+  /* Header */
+  --color-chrome: #1f3d2b;
+  --color-chrome-solid: #1f3d2b;
+  --color-on-chrome: #f7f4ea;
+  --color-chrome-accent: #d9b44a;
+
+  /* Hero */
+  --color-hero-overlay: rgba(15, 35, 22, 0.4);
+  --color-on-hero: #fffdf7;
+
+  /* Footer and dark bands */
+  --color-inverse: #16281d;
+  --color-on-inverse: #f7f4ea;
+  --color-on-inverse-muted: #b8c3b1;
+  --color-inverse-border: #2b4234;
+
+  /* Type details and shape */
+  --nav-font-scale: 0.8;
+  --weight-heading: 600;
+  --weight-label: 700;
+  --tracking-label: 0.14em;
+  --tracking-nav: 0.08em;
+  --radius-button: 999px;
+  --radius-card: 14px;
+  --radius-image: 14px;
+  --radius-photo: 14px;
+}
