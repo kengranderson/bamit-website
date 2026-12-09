@@ -25,10 +25,29 @@ A follow-up from the requirements discussion ([decision 0008](../decisions/0008-
 - [spikes/theming/README.md](../../spikes/theming/README.md) explains the approach, the files, how to add a theme, and screenshots.
 - Known gaps in the baseline: the current site's Adobe fonts are replaced by free look-alikes, the logo is redrawn as SVG, and images are still linked from the current site.
 
+## Publishing
+
+Follow-up prompt:
+
+> Outstanding. I love it. I want to publish this to the Bluehost site.
+
+The assistant built the spike on the owner's computer (through a Remote Control session, which uses the owner's own SSH key) and copied `dist/` into the Bluehost temporary-domain folder over SSH with `scp`. It backed up the folder's previous contents (the default Bluehost welcome page) first, then checked that the page, a theme file and a layout file loaded over HTTPS. That run also found that the two check scripts crashed on Windows (they turned file URLs into paths with `.pathname`), which is fixed here with `fileURLToPath`.
+
+This is a one-off manual upload. The automated deploy in [DEPLOYMENT.md](../DEPLOYMENT.md) comes with the site scaffold.
+
+## Real fonts for the baseline
+
+Follow-up prompt, after the assistant explained that the exact fonts need an Adobe Fonts web project:
+
+> Yes, get an Adobe Fonts license.
+
+The owner set up an Adobe Fonts web project with Adobe Garamond Pro and Futura PT Condensed and gave its ID. BAMIT Classic now loads those fonts first, with the free look-alikes as fallbacks.
+
 ## Manual steps
 
-None.
+- Created the Adobe Fonts web project (needs a paid Creative Cloud plan) and shared its project ID.
+- Allowed the Remote Control session that ran the upload on the owner's computer. The SSH login for Bluehost was already set up there.
 
 ## Decisions
 
-None new. The spike implements the switching mechanism that [decision 0008](../decisions/0008-pixel-perfect-baseline-with-theme-switcher.md) calls for. Whether to license the original Adobe fonts for the new site is an open question.
+None new. The spike implements the switching mechanism that [decision 0008](../decisions/0008-pixel-perfect-baseline-with-theme-switcher.md) calls for. The owner chose to license the original Adobe fonts for the baseline.

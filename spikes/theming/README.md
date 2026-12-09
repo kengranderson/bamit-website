@@ -61,7 +61,7 @@ scripts/                       the two checks above
 
 **BAMIT Classic + Classic spacing** is meant to match the current site as closely as possible. The colors, sizes, letter spacing and measurements were read from the live site's computed styles at a 1440px window. Known differences:
 
-- **Fonts.** The current site uses Adobe Fonts (Adobe Garamond Pro and Futura PT Condensed) through its Squarespace plan. Those cannot be used on another host without an Adobe Fonts web project for the new site. The spike uses free look-alikes from Google Fonts (EB Garamond and Barlow Condensed). This is an open question for the real site.
+- **Fonts.** The current site uses Adobe Fonts (Adobe Garamond Pro and Futura PT Condensed). BAMIT Classic loads the same fonts from the project's own Adobe Fonts web project, with free Google look-alikes (EB Garamond and Barlow Condensed) behind them in case the Adobe project is ever off. The Adobe project ID in the theme file is not a secret: every visitor's browser sees it.
 - **Logo.** Redrawn as SVG so it can take theme colors. The official logo file arrives with the content import.
 - **Contrast.** The current header (white text on a 40% teal wash) and footer links (40% white on dark gray) do not meet WCAG AA. Classic keeps them, marked as known exceptions in the theme file, so the baseline stays faithful. **BAMIT Refresh** is the same identity with those fixed.
 - **Images** are linked from the current site's image server for this spike. The content import copies them into the repository.
