@@ -138,4 +138,4 @@ Folders for the site itself (`src/`, `content/`, `public/`) arrive with the firs
 
 ## License
 
-[MIT](LICENSE). The license covers the code and documentation in this repository. BAMIT's name, logo, photos and written content belong to BAMIT and are not covered by the MIT License.
+[MIT](LICENSE). The license covers the code and documentation in this repository. BAMIT's name, logo, photos and written content belong to BAMIT, are used here with permission, and are not covered by the MIT License.
