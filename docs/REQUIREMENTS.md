@@ -51,7 +51,8 @@ This matters because a site with no server-side features can become a fully stat
 - **F9.** Use `@blackfacts/ui` for the theme, layout and components, adapted to BAMIT's brand (logo, colors, typography).
 - **F10.** Responsive from 360px phones to wide desktops, with a mobile menu.
 - **F11.** Meet WCAG 2.2 AA: keyboard navigation, focus states, contrast, alt text on every image, landmarks and headings.
-- **F12.** Keep the current site's overall structure so members recognize it; a visual refresh is welcome.
+- **F12.** The default look reproduces the current site pixel for pixel. A drop-down switches to a modernized look (cleaner spacing, tight mobile layout) rendered from the same content ([decision 0008](decisions/0008-pixel-perfect-baseline-with-theme-switcher.md)).
+- **F12a.** Visual regression checks compare the baseline with screenshots of the current site at phone, tablet and desktop widths.
 
 ### Search engines and sharing
 
@@ -119,5 +120,5 @@ These are asked one at a time; answers move into [decisions/](decisions/).
 4. ~~**Hosting target.**~~ Decided: a temporary-domain folder on the owner's Bluehost account ([decision 0005](decisions/0005-first-deploy-target.md)).
 5. ~~**Domain.**~~ Decided: demonstrate first on the temporary address; replacing bamit.org is longer term ([decision 0006](decisions/0006-domain-switch-later.md)).
 6. ~~**Drafts and one-off pages.**~~ Decided: announcements become News posts at their URLs; drafts are dropped ([decision 0007](decisions/0007-announcements-as-news.md)).
-7. **Brand.** Keep BAMIT's current look (colors, fonts) inside the BlackFacts components, or refresh it?
+7. ~~**Brand.**~~ Decided: pixel-perfect baseline plus a modernized look one drop-down away ([decision 0008](decisions/0008-pixel-perfect-baseline-with-theme-switcher.md)).
 8. **Repository home.** Keep the repo under the personal account, or move it to an organization?

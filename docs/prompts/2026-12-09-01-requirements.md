@@ -34,4 +34,5 @@ None yet.
 - [0005](../decisions/0005-first-deploy-target.md): first deploy to a temporary-domain folder on the owner's Bluehost account (answered in chat).
 - [0006](../decisions/0006-domain-switch-later.md): demonstrate first; replacing bamit.org is longer term (answered in chat).
 - [0007](../decisions/0007-announcements-as-news.md): announcements become News posts; drafts dropped (chosen from a decision card).
+- [0008](../decisions/0008-pixel-perfect-baseline-with-theme-switcher.md): pixel-perfect baseline with a modernized look one drop-down away (answered in chat).
 - Remaining: the open questions at the end of [REQUIREMENTS.md](../REQUIREMENTS.md).

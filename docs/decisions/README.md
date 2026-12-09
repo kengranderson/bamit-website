@@ -11,3 +11,4 @@ One short file per decision, named `NNNN-title.md`, with: the question, the opti
 | [0005](0005-first-deploy-target.md) | First deploy target is a Bluehost temporary-domain folder | Accepted |
 | [0006](0006-domain-switch-later.md) | Demonstrate first; replacing bamit.org is a longer-term goal | Accepted |
 | [0007](0007-announcements-as-news.md) | One-off announcement pages become News posts; drafts are dropped | Accepted |
+| [0008](0008-pixel-perfect-baseline-with-theme-switcher.md) | Pixel-perfect baseline, with a modern look one drop-down away | Accepted |
