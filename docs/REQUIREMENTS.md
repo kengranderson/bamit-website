@@ -9,7 +9,7 @@
 | G1 | A modern, easy-to-manage BAMIT website that can replace the Squarespace site at public.bamit.org (the replacement itself is a longer-term goal) | Every current page has an equivalent, the site scores 90+ in Lighthouse for performance, accessibility, best practices and SEO, and a content change is a one-file edit |
 | G2 | Hosted on Bluehost, with output that can be served anywhere | `npm run build` produces a self-contained `dist/` folder that works when copied to any static web server |
 | G3 | Built using only prompts and minor configuration | Every code change traces to a prompt in [prompts/](prompts/); hand edits are limited to configuration (secrets, DNS, hosting settings) and are logged |
-| G4 | Reproducible by others | A newcomer can follow the README and prompt log to set up, build and deploy an equivalent site |
+| G4 | Documented end to end | The README and prompt log record every step taken to set up, build and deploy the site |
 | G5 | Built on the BlackFacts design system and tools | `@blackfacts/ui` provides the theme and components; BlackFacts tooling is used where it fits (for example the deploy) |
 
 ## 2. The current site (inventory, 2026-12-09)
@@ -85,7 +85,7 @@ This matters because a site with no server-side features can become a fully stat
 
 ## 6. Constraints and special cases
 
-- **C1. Public repository, private dependencies.** This repo is public, but `@blackfacts/ui` and BlackFacts tools are private. Anyone without access cannot install `@blackfacts/ui`, and secrets are not given to workflows triggered by pull requests from forks, so outside contributions cannot run the full build in CI. See [PRIVATE-PACKAGES.md](PRIVATE-PACKAGES.md).
+- **C1. Public repository, private dependencies.** This repo is public, but `@blackfacts/ui` and BlackFacts tools are private. Anyone without access cannot install `@blackfacts/ui`, and secrets are not given to workflows triggered by pull requests from forks, so pull requests from forks cannot run the full build in CI. See [PRIVATE-PACKAGES.md](PRIVATE-PACKAGES.md).
 - **C2. Private GitHub Actions cannot be called from a public repository.** The BlackFacts shared-hosting deploy action lives in a private repository, so this repo cannot call it directly. An equivalent small deploy script is written here instead ([decision 0003](decisions/0003-public-deploy-script.md)). See [DEPLOYMENT.md](DEPLOYMENT.md).
 - **C3. Workflow files.** The AI assistant's cloud GitHub access cannot push files under `.github/workflows/`. Those files are written by the assistant but committed by a person (or by a local session using a person's own Git login). This is one of the "minor configuration" steps and will be logged.
 - **C4. Bluehost is Apache shared hosting.** Client-side routes need real HTML files or rewrite rules; pre-rendering (F13) avoids the issue. SSH must be turned on in the Bluehost portal before SFTP or rsync work.
@@ -108,7 +108,7 @@ This matters because a site with no server-side features can become a fully stat
 4. **Pages and design:** layouts and every page from section 3.
 5. **Deploy to a Bluehost temporary address,** with dry runs on pull requests.
 6. **Later:** review with BAMIT, fixes, then switch the bamit.org domain ([decision 0006](decisions/0006-domain-switch-later.md)).
-7. **Write-up:** the "how to reproduce this" guide, drawn from the prompt log.
+7. **Write-up:** how the site was built, drawn from the prompt log.
 
 ## 9. Open questions (all decided)
 

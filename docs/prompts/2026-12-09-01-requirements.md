@@ -22,6 +22,14 @@ Lightly cleaned up from voice transcription:
 2. Checked how the private BlackFacts packages are published: `@blackfacts/ui` is on GitHub Packages and needs React 19, MUI 9, Emotion and React Router 7. BlackFacts tools already has a shared-hosting deploy action used for Bluehost.
 3. Wrote [README.md](../../README.md), [REQUIREMENTS.md](../REQUIREMENTS.md), [PRIVATE-PACKAGES.md](../PRIVATE-PACKAGES.md) and [DEPLOYMENT.md](../DEPLOYMENT.md), and started this prompt log.
 
+## Follow-up prompt
+
+Lightly cleaned up from voice transcription:
+
+> In the main README, it's a little too much leaving the door open to get a lot of my time taken teaching folks how to do stuff, which is not something I can afford to do. So let's remove any reference to how to contribute. This is a demonstration project for folks to see how websites are being built in 2026. This is not a class. It could go in a lot of different directions, but that's going to be based on the number of people who get involved, and the people will come before the commitments.
+
+Result: removed the "How to contribute" section and wording that invited outside contributions, and added a short "About this project" note.
+
 ## Manual steps
 
 None yet.
