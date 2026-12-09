@@ -41,10 +41,10 @@ This matters because a site with no server-side features can become a fully stat
 - **F2.** Keep the existing URL paths (for example `/who-we-are`, `/events/2025/7/5/bamit-trip-to-south-africa-july-2025`). Where a path must change, add a permanent (301) redirect.
 - **F3.** Events are data: one file per event (title, date and time, location, description, image, registration link). The site generates the events list (upcoming and past) and each event page from those files, plus "add to calendar" links.
 - **F4.** Newsletters, annual reports, highlights, committees and leadership are data files too, so adding one is a single new entry.
-- **F5.** Announcement pages (the one-off pages) are Markdown files with a small header (title, date, image).
+- **F5.** Announcement pages (the one-off pages) become News posts: Markdown files with a small header (title, date, image), served at their original URLs, with a News listing page ([decision 0007](decisions/0007-announcements-as-news.md)).
 - **F6.** Copy images and the hosted PDFs into the repository so the site no longer depends on Squarespace. Optimize images at build time (modern formats, responsive sizes).
 - **F7.** Keep all external links (PayPal, Zelle, MIT Alumni community, Medium, Facebook, K12 STEM site) working.
-- **F8.** Unpublished or draft pages from the current site (such as "New Page" and "home2") are listed for a keep-or-drop decision, not copied automatically.
+- **F8.** Draft or unused pages from the current site (such as "New Page" and "home2") are not rebuilt; their URLs redirect to the home page ([decision 0007](decisions/0007-announcements-as-news.md)).
 
 ### Design
 
@@ -118,6 +118,6 @@ These are asked one at a time; answers move into [decisions/](decisions/).
 3. ~~**Content permission.**~~ Decided: approved ([decision 0004](decisions/0004-bamit-content-approved.md)). Who signs off before a domain switch waits until that step ([decision 0006](decisions/0006-domain-switch-later.md)).
 4. ~~**Hosting target.**~~ Decided: a temporary-domain folder on the owner's Bluehost account ([decision 0005](decisions/0005-first-deploy-target.md)).
 5. ~~**Domain.**~~ Decided: demonstrate first on the temporary address; replacing bamit.org is longer term ([decision 0006](decisions/0006-domain-switch-later.md)).
-6. **Drafts and one-off pages.** Keep, archive or drop the draft and one-off announcement pages?
+6. ~~**Drafts and one-off pages.**~~ Decided: announcements become News posts at their URLs; drafts are dropped ([decision 0007](decisions/0007-announcements-as-news.md)).
 7. **Brand.** Keep BAMIT's current look (colors, fonts) inside the BlackFacts components, or refresh it?
 8. **Repository home.** Keep the repo under the personal account, or move it to an organization?
