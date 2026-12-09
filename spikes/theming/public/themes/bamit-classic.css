@@ -2,10 +2,10 @@
  * Theme: BAMIT Classic
  * Baseline: the current public.bamit.org look, copied as closely as possible.
  * Colors are the computed values from the live site (2026-12-09).
- * Fonts: the live site uses Adobe Fonts (adobe-garamond-pro, futura-pt-condensed),
- * licensed to the Squarespace site. Free Google stand-ins are used here
- * (EB Garamond, Barlow Condensed). Using the exact fonts needs an Adobe Fonts
- * web project for the new site, which is an open question.
+ * Fonts: the same Adobe Fonts as the live site (adobe-garamond-pro,
+ * futura-pt-condensed), served from BAMIT's own Adobe Fonts web project.
+ * Free Google look-alikes (EB Garamond, Barlow Condensed) follow in each
+ * stack, so the page still reads correctly if the Adobe project is ever off.
  *
  * contrast-exception: on-chrome/chrome  The live header is a 40% teal wash with
  *   white text. Over a light page it reads at about 1.6:1. Kept so the baseline
@@ -19,13 +19,14 @@
  *
  * A theme file sets ONLY colors, fonts and shape. Every --color-* role is required.
  */
+@import url('https://use.typekit.net/gxy0rgl.css');
 @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,600&family=Barlow+Condensed:wght@300;500&display=swap');
 
 :root {
   /* Fonts */
-  --font-heading: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;
-  --font-body: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;
-  --font-label: 'Barlow Condensed', 'Futura PT Condensed', 'Arial Narrow', sans-serif;
+  --font-heading: 'adobe-garamond-pro', 'EB Garamond', Garamond, serif;
+  --font-body: 'adobe-garamond-pro', 'EB Garamond', Garamond, serif;
+  --font-label: 'futura-pt-condensed', 'Barlow Condensed', 'Arial Narrow', sans-serif;
   --font-ui: system-ui, sans-serif;
 
   /* Page and text */
