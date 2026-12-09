@@ -6,7 +6,7 @@
 
 | | Goal | How we will know it is met |
 |---|---|---|
-| G1 | A modern, easy-to-manage BAMIT website that replaces the Squarespace site at public.bamit.org | Every current page has an equivalent, the site scores 90+ in Lighthouse for performance, accessibility, best practices and SEO, and a content change is a one-file edit |
+| G1 | A modern, easy-to-manage BAMIT website that can replace the Squarespace site at public.bamit.org (the replacement itself is a longer-term goal) | Every current page has an equivalent, the site scores 90+ in Lighthouse for performance, accessibility, best practices and SEO, and a content change is a one-file edit |
 | G2 | Hosted on Bluehost, with output that can be served anywhere | `npm run build` produces a self-contained `dist/` folder that works when copied to any static web server |
 | G3 | Built using only prompts and minor configuration | Every code change traces to a prompt in [prompts/](prompts/); hand edits are limited to configuration (secrets, DNS, hosting settings) and are logged |
 | G4 | Reproducible by others | A newcomer can follow the README and prompt log to set up, build and deploy an equivalent site |
@@ -106,7 +106,7 @@ This matters because a site with no server-side features can become a fully stat
 3. **Content import:** a script that reads the current site and writes content files and images into the repo, then a human review of what was imported.
 4. **Pages and design:** layouts and every page from section 3.
 5. **Deploy to a Bluehost temporary address,** with dry runs on pull requests.
-6. **Review with BAMIT,** fixes, then switch the bamit.org domain.
+6. **Later:** review with BAMIT, fixes, then switch the bamit.org domain ([decision 0006](decisions/0006-domain-switch-later.md)).
 7. **Write-up:** the "how to reproduce this" guide, drawn from the prompt log.
 
 ## 9. Open questions
@@ -115,9 +115,9 @@ These are asked one at a time; answers move into [decisions/](decisions/).
 
 1. ~~**Can outsiders build it?**~~ Decided: reproducible by reading for now; building needs package access. See [decision 0002](decisions/0002-private-packages-read-only-reproducible.md).
 2. ~~**Deploy action.**~~ Decided: write a small public deploy script here. See [decision 0003](decisions/0003-public-deploy-script.md).
-3. ~~**Content permission.**~~ Decided: approved ([decision 0004](decisions/0004-bamit-content-approved.md)). Still open: who signs off on the site before the domain switch?
+3. ~~**Content permission.**~~ Decided: approved ([decision 0004](decisions/0004-bamit-content-approved.md)). Who signs off before a domain switch waits until that step ([decision 0006](decisions/0006-domain-switch-later.md)).
 4. ~~**Hosting target.**~~ Decided: a temporary-domain folder on the owner's Bluehost account ([decision 0005](decisions/0005-first-deploy-target.md)).
-5. **Domain.** Is the goal to replace public.bamit.org (and www.bamit.org), and who controls the bamit.org DNS today?
+5. ~~**Domain.**~~ Decided: demonstrate first on the temporary address; replacing bamit.org is longer term ([decision 0006](decisions/0006-domain-switch-later.md)).
 6. **Drafts and one-off pages.** Keep, archive or drop the draft and one-off announcement pages?
 7. **Brand.** Keep BAMIT's current look (colors, fonts) inside the BlackFacts components, or refresh it?
 8. **Repository home.** Keep the repo under the personal account, or move it to an organization?

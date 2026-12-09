@@ -9,3 +9,4 @@ One short file per decision, named `NNNN-title.md`, with: the question, the opti
 | [0003](0003-public-deploy-script.md) | Deploy with a small public script written in this repo | Accepted |
 | [0004](0004-bamit-content-approved.md) | BAMIT content may be copied into this public repository | Accepted |
 | [0005](0005-first-deploy-target.md) | First deploy target is a Bluehost temporary-domain folder | Accepted |
+| [0006](0006-domain-switch-later.md) | Demonstrate first; replacing bamit.org is a longer-term goal | Accepted |

@@ -32,4 +32,5 @@ None yet.
 - [0003](../decisions/0003-public-deploy-script.md): write a small public deploy script here (chosen from a decision card).
 - [0004](../decisions/0004-bamit-content-approved.md): BAMIT content approved for the public repo (chosen from a decision card).
 - [0005](../decisions/0005-first-deploy-target.md): first deploy to a temporary-domain folder on the owner's Bluehost account (answered in chat).
+- [0006](../decisions/0006-domain-switch-later.md): demonstrate first; replacing bamit.org is longer term (answered in chat).
 - Remaining: the open questions at the end of [REQUIREMENTS.md](../REQUIREMENTS.md).
