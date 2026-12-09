@@ -85,7 +85,7 @@ This matters because a site with no server-side features can become a fully stat
 ## 6. Constraints and special cases
 
 - **C1. Public repository, private dependencies.** This repo is public, but `@blackfacts/ui` and BlackFacts tools are private. Anyone without access cannot install `@blackfacts/ui`, and secrets are not given to workflows triggered by pull requests from forks, so outside contributions cannot run the full build in CI. See [PRIVATE-PACKAGES.md](PRIVATE-PACKAGES.md).
-- **C2. Private GitHub Actions cannot be called from a public repository.** The BlackFacts shared-hosting deploy action lives in a private repository, so this repo cannot call it directly. It would have to be copied into this repo (which makes that copy public) or replaced with an equivalent written here. See [DEPLOYMENT.md](DEPLOYMENT.md).
+- **C2. Private GitHub Actions cannot be called from a public repository.** The BlackFacts shared-hosting deploy action lives in a private repository, so this repo cannot call it directly. An equivalent small deploy script is written here instead ([decision 0003](decisions/0003-public-deploy-script.md)). See [DEPLOYMENT.md](DEPLOYMENT.md).
 - **C3. Workflow files.** The AI assistant's cloud GitHub access cannot push files under `.github/workflows/`. Those files are written by the assistant but committed by a person (or by a local session using a person's own Git login). This is one of the "minor configuration" steps and will be logged.
 - **C4. Bluehost is Apache shared hosting.** Client-side routes need real HTML files or rewrite rules; pre-rendering (F13) avoids the issue. SSH must be turned on in the Bluehost portal before SFTP or rsync work.
 - **C5. Content ownership.** BAMIT's text, photos and logo belong to BAMIT. Copying them into a public repository needs BAMIT's agreement (see open questions).
@@ -114,7 +114,7 @@ This matters because a site with no server-side features can become a fully stat
 These are asked one at a time; answers move into [decisions/](decisions/).
 
 1. ~~**Can outsiders build it?**~~ Decided: reproducible by reading for now; building needs package access. See [decision 0002](decisions/0002-private-packages-read-only-reproducible.md).
-2. **Deploy action.** Copy the BlackFacts shared-hosting deploy action into this public repo, or write an equivalent small deploy script here?
+2. ~~**Deploy action.**~~ Decided: write a small public deploy script here. See [decision 0003](decisions/0003-public-deploy-script.md).
 3. **Content permission.** Has BAMIT agreed to its content and images being copied into a public repository, and who approves the site before the domain switch?
 4. **Hosting target.** Which Bluehost account and folder (or temporary domain) should the site deploy to first?
 5. **Domain.** Is the goal to replace public.bamit.org (and www.bamit.org), and who controls the bamit.org DNS today?

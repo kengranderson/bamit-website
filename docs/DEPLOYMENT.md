@@ -1,6 +1,6 @@
 # Deploying to Bluehost
 
-**Status:** Draft 1 (2026-12-09). Nothing is deployed yet. Open questions 2, 4 and 5 in [REQUIREMENTS.md](REQUIREMENTS.md) decide the details.
+**Status:** Draft 1 (2026-12-09). Nothing is deployed yet. Deploy code decided ([decision 0003](decisions/0003-public-deploy-script.md)); open questions 4 and 5 in [REQUIREMENTS.md](REQUIREMENTS.md) decide the details.
 
 ## What gets deployed
 
@@ -41,7 +41,7 @@ Safety rules the deploy follows (taken from the BlackFacts shared-hosting deploy
 - One deploy at a time.
 - The dedicated key's `authorized_keys` line disables forwarding and terminals and can be revoked on its own.
 
-**Which code runs the deploy** is open question 2: a public copy of the BlackFacts shared-hosting action, or a short equivalent script written here. A public repository cannot call the private action directly.
+**Which code runs the deploy:** a short script written in this repository, following the rules above ([decision 0003](decisions/0003-public-deploy-script.md)). A public repository cannot call the private BlackFacts action directly.
 
 **Who commits the workflow file:** the AI assistant writes `.github/workflows/deploy.yml`, but its cloud GitHub access cannot push workflow files, so a person commits that one file (or runs a local session under their own Git login). This is logged in the prompt log as a manual step.
 

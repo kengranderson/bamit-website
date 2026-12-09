@@ -91,7 +91,7 @@ BlackFacts tools is a repository of scripts, not an npm package, so the options 
 - **Copy the action into this repo.** Works, but makes that copy public. Acceptable only if its owner agrees, and it should carry a note saying where it came from and how to refresh it.
 - **Write the small equivalent here.** The deploy step is essentially "build, rsync over SSH with a pinned host key, then check the site answers". That is a few dozen lines and can be public from day one.
 
-How this applies to the deploy is in [DEPLOYMENT.md](DEPLOYMENT.md).
+For the deploy, the last option was chosen ([decision 0003](decisions/0003-public-deploy-script.md)). Details are in [DEPLOYMENT.md](DEPLOYMENT.md).
 
 ## Security rules
 

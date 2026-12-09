@@ -29,4 +29,5 @@ None yet.
 ## Decisions
 
 - [0002](../decisions/0002-private-packages-read-only-reproducible.md): reproducible by reading for now (chosen from a decision card).
+- [0003](../decisions/0003-public-deploy-script.md): write a small public deploy script here (chosen from a decision card).
 - Remaining: the open questions at the end of [REQUIREMENTS.md](../REQUIREMENTS.md).
