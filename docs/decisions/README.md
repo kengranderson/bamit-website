@@ -1,0 +1,11 @@
+# Decision records
+
+One short file per decision, named `NNNN-title.md`, with: the question, the options considered, what was decided and by whom, and why. Decisions are never edited after the fact; a later decision that changes one links back to it.
+
+| # | Decision | Status |
+|---|---|---|
+| [0001](0001-react-vite-static-output.md) | React + Vite, static output served anywhere | Accepted |
+| [0002](0002-private-packages-read-only-reproducible.md) | Private packages from GitHub Packages; reproducible by reading for now | Accepted |
+| [0003](0003-public-deploy-script.md) | Deploy with a small public script written in this repo | Accepted |
+| [0004](0004-bamit-content-approved.md) | BAMIT content may be copied into this public repository | Accepted |
+| [0005](0005-first-deploy-target.md) | First deploy target is a Bluehost temporary-domain folder | Accepted |
