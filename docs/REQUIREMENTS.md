@@ -1,12 +1,12 @@
 # Requirements
 
-**Status:** Draft 1 (2026-12-09). Open questions are at the end and are being decided one at a time. Each answer is recorded in [decisions/](decisions/) and reflected here.
+**Status:** Draft 2 (2026-12-09). All open questions are decided; each answer is recorded in [decisions/](decisions/) and reflected here. Next: phase 2 (scaffold).
 
 ## 1. Goals
 
 | | Goal | How we will know it is met |
 |---|---|---|
-| G1 | A modern, easy-to-manage BAMIT website that replaces the Squarespace site at public.bamit.org | Every current page has an equivalent, the site scores 90+ in Lighthouse for performance, accessibility, best practices and SEO, and a content change is a one-file edit |
+| G1 | A modern, easy-to-manage BAMIT website that can replace the Squarespace site at public.bamit.org (the replacement itself is a longer-term goal) | Every current page has an equivalent, the site scores 90+ in Lighthouse for performance, accessibility, best practices and SEO, and a content change is a one-file edit |
 | G2 | Hosted on Bluehost, with output that can be served anywhere | `npm run build` produces a self-contained `dist/` folder that works when copied to any static web server |
 | G3 | Built using only prompts and minor configuration | Every code change traces to a prompt in [prompts/](prompts/); hand edits are limited to configuration (secrets, DNS, hosting settings) and are logged |
 | G4 | Reproducible by others | A newcomer can follow the README and prompt log to set up, build and deploy an equivalent site |
@@ -41,17 +41,18 @@ This matters because a site with no server-side features can become a fully stat
 - **F2.** Keep the existing URL paths (for example `/who-we-are`, `/events/2025/7/5/bamit-trip-to-south-africa-july-2025`). Where a path must change, add a permanent (301) redirect.
 - **F3.** Events are data: one file per event (title, date and time, location, description, image, registration link). The site generates the events list (upcoming and past) and each event page from those files, plus "add to calendar" links.
 - **F4.** Newsletters, annual reports, highlights, committees and leadership are data files too, so adding one is a single new entry.
-- **F5.** Announcement pages (the one-off pages) are Markdown files with a small header (title, date, image).
+- **F5.** Announcement pages (the one-off pages) become News posts: Markdown files with a small header (title, date, image), served at their original URLs, with a News listing page ([decision 0007](decisions/0007-announcements-as-news.md)).
 - **F6.** Copy images and the hosted PDFs into the repository so the site no longer depends on Squarespace. Optimize images at build time (modern formats, responsive sizes).
 - **F7.** Keep all external links (PayPal, Zelle, MIT Alumni community, Medium, Facebook, K12 STEM site) working.
-- **F8.** Unpublished or draft pages from the current site (such as "New Page" and "home2") are listed for a keep-or-drop decision, not copied automatically.
+- **F8.** Draft or unused pages from the current site (such as "New Page" and "home2") are not rebuilt; their URLs redirect to the home page ([decision 0007](decisions/0007-announcements-as-news.md)).
 
 ### Design
 
 - **F9.** Use `@blackfacts/ui` for the theme, layout and components, adapted to BAMIT's brand (logo, colors, typography).
 - **F10.** Responsive from 360px phones to wide desktops, with a mobile menu.
 - **F11.** Meet WCAG 2.2 AA: keyboard navigation, focus states, contrast, alt text on every image, landmarks and headings.
-- **F12.** Keep the current site's overall structure so members recognize it; a visual refresh is welcome.
+- **F12.** The default look reproduces the current site pixel for pixel. A drop-down switches to a modernized look (cleaner spacing, tight mobile layout) rendered from the same content ([decision 0008](decisions/0008-pixel-perfect-baseline-with-theme-switcher.md)).
+- **F12a.** Visual regression checks compare the baseline with screenshots of the current site at phone, tablet and desktop widths.
 
 ### Search engines and sharing
 
@@ -106,18 +107,18 @@ This matters because a site with no server-side features can become a fully stat
 3. **Content import:** a script that reads the current site and writes content files and images into the repo, then a human review of what was imported.
 4. **Pages and design:** layouts and every page from section 3.
 5. **Deploy to a Bluehost temporary address,** with dry runs on pull requests.
-6. **Review with BAMIT,** fixes, then switch the bamit.org domain.
+6. **Later:** review with BAMIT, fixes, then switch the bamit.org domain ([decision 0006](decisions/0006-domain-switch-later.md)).
 7. **Write-up:** the "how to reproduce this" guide, drawn from the prompt log.
 
-## 9. Open questions
+## 9. Open questions (all decided)
 
-These are asked one at a time; answers move into [decisions/](decisions/).
+Asked one at a time; the answers are in [decisions/](decisions/).
 
 1. ~~**Can outsiders build it?**~~ Decided: reproducible by reading for now; building needs package access. See [decision 0002](decisions/0002-private-packages-read-only-reproducible.md).
 2. ~~**Deploy action.**~~ Decided: write a small public deploy script here. See [decision 0003](decisions/0003-public-deploy-script.md).
-3. ~~**Content permission.**~~ Decided: approved ([decision 0004](decisions/0004-bamit-content-approved.md)). Still open: who signs off on the site before the domain switch?
+3. ~~**Content permission.**~~ Decided: approved ([decision 0004](decisions/0004-bamit-content-approved.md)). Who signs off before a domain switch waits until that step ([decision 0006](decisions/0006-domain-switch-later.md)).
 4. ~~**Hosting target.**~~ Decided: a temporary-domain folder on the owner's Bluehost account ([decision 0005](decisions/0005-first-deploy-target.md)).
-5. **Domain.** Is the goal to replace public.bamit.org (and www.bamit.org), and who controls the bamit.org DNS today?
-6. **Drafts and one-off pages.** Keep, archive or drop the draft and one-off announcement pages?
-7. **Brand.** Keep BAMIT's current look (colors, fonts) inside the BlackFacts components, or refresh it?
-8. **Repository home.** Keep the repo under the personal account, or move it to an organization?
+5. ~~**Domain.**~~ Decided: demonstrate first on the temporary address; replacing bamit.org is longer term ([decision 0006](decisions/0006-domain-switch-later.md)).
+6. ~~**Drafts and one-off pages.**~~ Decided: announcements become News posts at their URLs; drafts are dropped ([decision 0007](decisions/0007-announcements-as-news.md)).
+7. ~~**Brand.**~~ Decided: pixel-perfect baseline plus a modernized look one drop-down away ([decision 0008](decisions/0008-pixel-perfect-baseline-with-theme-switcher.md)).
+8. ~~**Repository home.**~~ Decided: stays under the personal account ([decision 0009](decisions/0009-repo-stays-personal.md)).
