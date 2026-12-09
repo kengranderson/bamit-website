@@ -5,8 +5,9 @@
 // reported as warnings instead of failures.
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const dir = new URL('../public/themes/', import.meta.url).pathname;
+const dir = fileURLToPath(new URL('../public/themes/', import.meta.url));
 
 export const ROLES = [
   'page', 'surface', 'surface-alt', 'border', 'text', 'text-muted', 'heading', 'link', 'link-hover', 'focus',
